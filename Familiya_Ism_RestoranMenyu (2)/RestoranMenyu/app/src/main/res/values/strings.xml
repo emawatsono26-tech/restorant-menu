@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<resources>
+    <string name="app_name">Restoran Menyu</string>
+    <string name="header_title">Samarqand Restoran &amp; Kafe</string>
+    <string name="header_subtitle">Mazali taomlar menyusi</string>
+    <string name="search_hint">Taom qidirish…</string>
+    <string name="nothing_found">Hech narsa topilmadi</string>
+    <string name="add">Qo\'shish</string>
+    <string name="added_to_cart">%1$s savatga qo\'shildi</string>
+    <string name="add_with_price">Savatga qo\'shish · %1$s</string>
+    <string name="cart_empty_button">Savat bo\'sh</string>
+    <string name="cart_button">Savat (%1$d) · %2$s</string>
+    <string name="cart_title">Savat</string>
+    <string name="cart_empty">Savatingiz hozircha bo\'sh</string>
+    <string name="clear">Tozalash</string>
+    <string name="total">Jami: %1$s</string>
+    <string name="table_hint">Stol raqami</string>
+    <string name="table_error">Stol raqamini kiriting</string>
+    <string name="order">Buyurtma berish</string>
+    <string name="order_title">Buyurtma qabul qilindi</string>
+    <string name="order_message">Stol raqami: %1$d\nTo\'lov summasi: %2$s\n\nYoqimli ishtaha!</string>
+    <string name="ok">OK</string>
+    <string name="back">Orqaga</string>
+    <string name="minus">−</string>
+    <string name="plus">+</string>
+</resources>
